@@ -1,0 +1,17 @@
+.banner{
+    height: 85vh;
+    background-color: rgb(225, 229, 230);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+}
+.title{
+    font-size: 2.6rem;
+}
+.text{
+    line-height: 170%;
+    text-align: center;
+    max-width: 70%;
+}

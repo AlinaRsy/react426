@@ -1,0 +1,10 @@
+.category.active{
+    background-color: darkblue;
+    color: white;
+}
+.category{
+    background-color: rgb(223, 223, 223);
+    padding: 0.6rem;
+    color: rgba(0, 0, 0, 0.897);
+    border-radius: 4px;
+}
